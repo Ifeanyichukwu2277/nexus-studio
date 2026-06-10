@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Closed | Nexus Studio</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="mesh-bg"></div>
+  <div class="mesh-orb orb1"></div>
+  <div class="mesh-orb orb2"></div>
+
+  <div class="closed-page">
+    <div class="closed-card">
+      <span class="closed-icon">🌙</span>
+      <h1>We're <span class="gradient-text">Offline</span> Right Now</h1>
+      <p>Nexus Studio is available Monday to Friday, 9:00 AM – 5:00 PM. We're either enjoying the weekend or catching some rest.</p>
+      <p style="font-size:0.85rem;">Your current time: <strong><%= now %></strong></p>
+      <div class="next-open">
+        🟢 We open again: <%= nextOpen %>
+      </div>
+      <p style="margin-top:1.5rem; font-size:0.85rem;">
+        Got an urgent message? Email us at <strong>hello@nexusstudio.io</strong> and we'll get back to you first thing.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

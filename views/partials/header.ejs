@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %> | Nexus Studio</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="mesh-bg"></div>
+  <div class="mesh-orb orb1"></div>
+  <div class="mesh-orb orb2"></div>
+
+  <div class="page-wrap">
+    <nav>
+      <div class="nav-inner">
+        <a href="/" class="nav-logo">✦ Nexus Studio</a>
+        <ul class="nav-links">
+          <li><a href="/" class="<%= page === 'home' ? 'active' : '' %>">Home</a></li>
+          <li><a href="/services" class="<%= page === 'services' ? 'active' : '' %>">Our Services</a></li>
+          <li><a href="/contact" class="nav-cta <%= page === 'contact' ? 'active' : '' %>">Contact Us</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>

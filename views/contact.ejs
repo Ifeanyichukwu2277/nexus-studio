@@ -1,0 +1,111 @@
+<%- include('partials/header', { title: 'Contact Us', page: 'contact' }) %>
+
+<section style="padding: 7rem 2rem;">
+  <div class="section-inner">
+    <div class="contact-grid">
+
+      <!-- Left: Info -->
+      <div class="contact-info">
+        <div class="badge reveal"><span class="badge-dot"></span> Let's Talk</div>
+        <h2 class="reveal">Start Your Next<br><span class="gradient-text">Big Project</span></h2>
+        <p class="reveal">Tell us what you're building. We'll come back to you with a clear scope, honest timeline, and a fair quote — usually within one business day.</p>
+
+        <div class="contact-detail reveal">
+          <div class="contact-detail-icon">📍</div>
+          <div class="contact-detail-text">
+            <strong>Studio</strong>
+            <span>27 Innovation Ave, Lagos, NG 100001</span>
+          </div>
+        </div>
+
+        <div class="contact-detail reveal">
+          <div class="contact-detail-icon">📧</div>
+          <div class="contact-detail-text">
+            <strong>Email</strong>
+            <span>hello@nexusstudio.io</span>
+          </div>
+        </div>
+
+        <div class="contact-detail reveal">
+          <div class="contact-detail-icon">📞</div>
+          <div class="contact-detail-text">
+            <strong>Phone</strong>
+            <span>+234 800 NEXUS 01</span>
+          </div>
+        </div>
+
+        <div class="contact-detail reveal">
+          <div class="contact-detail-icon">🕐</div>
+          <div class="contact-detail-text">
+            <strong>Working Hours</strong>
+            <span>Mon–Fri, 9:00 AM – 5:00 PM WAT</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-card reveal">
+        <h3 style="font-family:var(--font-display); font-size:1.3rem; font-weight:600; margin-bottom:1.5rem;">Send us a message</h3>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Alex">
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Johnson">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="alex@company.com">
+        </div>
+
+        <div class="form-group">
+          <label>Company (optional)</label>
+          <input type="text" placeholder="Acme Inc.">
+        </div>
+
+        <div class="form-group">
+          <label>Service Interested In</label>
+          <select>
+            <option value="" disabled selected>Select a service…</option>
+            <option>Brand & UI Design</option>
+            <option>Full-Stack Web App</option>
+            <option>AI-Powered Integration</option>
+            <option>SEO & Performance Audit</option>
+            <option>Cloud Infrastructure Setup</option>
+            <option>Monthly Retainer</option>
+            <option>Something else</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Tell us about your project</label>
+          <textarea placeholder="Describe what you're trying to build, your timeline, and any specific requirements…"></textarea>
+        </div>
+
+        <button type="button" class="btn btn-primary" style="width:100%; justify-content:center; font-size:1rem;" onclick="handleSubmit(this)">
+          Send Message →
+        </button>
+
+        <p style="color:var(--muted); font-size:0.78rem; text-align:center; margin-top:1rem;">
+          We respond within 1 business day. Your details are never shared.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+function handleSubmit(btn) {
+  btn.textContent = '✓ Message Sent!';
+  btn.style.background = 'linear-gradient(135deg, #059669, #047857)';
+  btn.disabled = true;
+}
+</script>
+
+<%- include('partials/footer') %>
